@@ -4,12 +4,6 @@ Estudiante de Ingeniería en Computación en el Tecnológico de Costa Rica, con 
 
 ## Proyectos
 
-### [Mis maquinitas](https://github.com/dylanrc16/Arcade)
-
-Nueve juegos para el celular en una sola página web. Se instala desde el navegador y funciona sin internet. **[Jugar ahora](https://dylanrc16.github.io/Arcade/)**
-
-<a href="https://dylanrc16.github.io/Arcade/"><img src="img/arcade.png" alt="Menú de Mis maquinitas con las portadas de los juegos" width="100%"></a>
-
 <table>
 <tr>
 <td width="50%" valign="top">
