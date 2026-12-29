@@ -1,4 +1,4 @@
-<img src="img/portada.png" alt="Dylan Rodríguez, Ingeniería en Computación, TEC" width="100%">
+<img src="img/portada-v2.png" alt="Dylan Rodríguez, Ingeniería en Computación, TEC" width="100%">
 
 Estudiante de Ingeniería en Computación en el Tecnológico de Costa Rica, con enfoque en Cloud Computing.
 
