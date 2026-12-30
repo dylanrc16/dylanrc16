@@ -2,7 +2,7 @@
 
 Estudiante de Ingeniería en Computación en el Tecnológico de Costa Rica, con enfoque en Cloud Computing.
 
-## Proyectos
+### Proyectos
 
 <table>
 <tr>
